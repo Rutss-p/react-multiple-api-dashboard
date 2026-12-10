@@ -113,6 +113,7 @@ export default function App() {
       <BookingSummary
         guestName={guestName}
       />
+          
       {/* Mutating State */}
       {guestData.map((guest, index) => (
         <p key={index}>{guest}</p>
